@@ -1,0 +1,147 @@
+html,
+body,
+#app {
+    height: 100%;
+}
+
+#app {
+    display: grid;
+    grid-template-rows: 56px 1fr 100px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+body{
+    background-color: beige;
+}
+
+main{
+    width: 80%;
+    margin: auto;
+    background-color: pink;
+    padding: 3%;    
+}
+
+header{
+    margin: auto;
+    width: 70%;
+}
+
+nav ul li{
+    text-align: center;
+    display: inline;
+    }
+
+    nav ul li a{
+    padding: 1%;
+    margin: 1%;
+    text-decoration: none;
+    color: black;
+    background-color: greenyellow;
+    }
+
+    nav ul li a:hover{
+    color: white;
+    background-color: black;
+    }
+
+footer{
+    width: 80%;
+    margin: auto;
+}
+.g1{
+    display: inline-block;
+    list-style: none;
+    }
+
+    .g1 figure{
+        padding: 20px;
+        background-color: blueviolet;    
+    }
+        
+    .g1 figure:hover{
+        background-color: rgb(20, 22, 135);
+    }
+
+    .g1 figcaption{
+    color: black;
+    text-align: center;
+    background-color: coral;
+    }
+
+    .g2{
+    display: inline-block;
+    list-style: none;
+    }
+    
+    .g2 figure{
+        padding: 20px;
+        background-color: red;    
+    }
+        
+    .g2 figure:hover{
+        background-color: rgb(177, 35, 35);
+    }
+
+    .g2 figcaption{
+    color: black;
+    text-align: center;
+    background-color: greenyellow;
+    }
+
+    .g3{
+    display: inline-block;
+    list-style: none;
+    }
+    
+    .g3 figure{
+        padding: 20px;
+        background-color: greenyellow;    
+    }
+        
+    .g3 figure:hover{
+        background-color: green;
+    }
+    .g3 figcaption{
+    color: black;
+    text-align: center;
+    background-color: whitesmoke;
+    }
+
+    .g4{
+    display: inline-block;
+    list-style: none;
+    }
+    
+    .g4 figure{
+        padding: 20px;
+        background-color: orange;    
+    }
+        
+    .g4 figure:hover{
+        background-color: chocolate;
+    }
+
+    .g4 figcaption{
+    color: black;
+    text-align: center;
+    background-color: whitesmoke;
+    }
+    
+.header {
+    background-color: white;
+}
+
+li{
+    text-align: inline;
+    display: inline-block;
+}
